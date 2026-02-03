@@ -28,10 +28,10 @@ const Footer = () => {
         <div>
           <h2 className="text-xl font-semibold mb-3">Our Services</h2>
           <ul className="space-y-2 text-sm">
-            <li>General Checkup</li>
-            <li>Cardiology</li>
-            <li>Dental Care</li>
-            <li>Emergency Service</li>
+            <li>PHYSIOTHERAPY</li>
+            <li>DIAGNOSTICS</li>
+            <li>DIALYSIS</li>
+            <li>TELECONSULTATION</li>
           </ul>
         </div>
 
@@ -41,7 +41,7 @@ const Footer = () => {
           <ul className="space-y-3 text-sm">
             <li className="flex items-center gap-2"><FaPhoneAlt /> +91 98765 43210</li>
             <li className="flex items-center gap-2"><FaEnvelope /> sevaexpress@gmail.com</li>
-            <li className="flex items-center gap-2"><FaMapMarkerAlt /> Jaipur, India</li>
+            <li className="flex items-center gap-2"><FaMapMarkerAlt /> Jaipur,Rajasthan, India</li>
           </ul>
 
           {/* Social Icons */}
@@ -55,7 +55,7 @@ const Footer = () => {
 
       {/* Bottom Footer */}
       <div className="text-center text-xs border-t border-gray-500 mt-8 pt-4">
-        © {new Date().getFullYear()} MediCare Clinic. All Rights Reserved.
+        © {new Date().getFullYear()} All Rights Reserved.
       </div>
     </footer>
   );

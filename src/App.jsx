@@ -19,7 +19,7 @@ function App() {
   <Route path="/" element={<Home/>} />
     <Route path="/aboutus" element={<AboutUs/>} />
   <Route path="/contactus" element={<ContactUs/>} />
-  <Route path="/allproducts" element={<AllProducts/>} />
+  {/* <Route path="/allproducts" element={<AllProducts/>} /> */}
   <Route path="/healthblog" element={<HealthBlog/>} />
 
  </Routes>

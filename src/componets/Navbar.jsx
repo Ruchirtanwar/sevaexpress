@@ -3,20 +3,20 @@ import { FiUser, FiChevronDown, FiSearch, FiMenu, FiX } from "react-icons/fi";
 import { Link } from "react-router-dom";
 import logo from "../assets/logo.png"
 const Navbar = () => {
-  const [openCategory, setOpenCategory] = useState(false);
+  // const [openCategory, setOpenCategory] = useState(false);
   const [mobileMenu, setMobileMenu] = useState(false);
   const modalRef = useRef(null);
 
-  // Close dropdown when clicking outside
-  useEffect(() => {
-    const handleClickOutside = (e) => {
-      if (modalRef.current && !modalRef.current.contains(e.target)) {
-        setOpenCategory(false);
-      }
-    };
-    document.addEventListener("mousedown", handleClickOutside);
-    return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, []);
+  // // Close dropdown when clicking outside
+  // useEffect(() => {
+  //   const handleClickOutside = (e) => {
+  //     if (modalRef.current && !modalRef.current.contains(e.target)) {
+  //       setOpenCategory(false);
+  //     }
+  //   };
+  //   document.addEventListener("mousedown", handleClickOutside);
+  //   return () => document.removeEventListener("mousedown", handleClickOutside);
+  // }, []);
 
   const categories = [
     "Must Have",
@@ -53,7 +53,7 @@ const Navbar = () => {
             <FiSearch className="absolute top-1/2 left-3 -translate-y-1/2 text-gray-500 text-xl" />
             <input
               type="text"
-              placeholder="Search for Medicine"
+              placeholder="Search for Services"
               className="w-full border border-gray-300 rounded-full py-2 px-11 focus:outline-none focus:ring-2 focus:ring-blue-500"
             />
           </div>
@@ -92,22 +92,22 @@ const Navbar = () => {
 <div className="flex items-center gap-1 cursor-pointer relative">
 
   {/* ✅ Link works normally */}
-  <Link to="/allproducts" className="hover:text-blue-600"
+  {/* <Link to="/allproducts" className="hover:text-blue-600"
 >
     Category
-  </Link>
+  </Link> */}
 
-  {/* ✅ Dropdown trigger separate */}
+  {/* ✅ Dropdown trigger separate
   <FiChevronDown
     className="ml-1 cursor-pointer hover:text-blue-600"
     onMouseEnter={() => setOpenCategory(true)}
     onClick={() => setOpenCategory(!openCategory)}
-  />
+  /> */}
 
 </div>
         </div>
 
-        {/* Desktop Dropdown */}
+        {/* Desktop Dropdown
         {openCategory && (
           <div
             ref={modalRef}
@@ -118,7 +118,7 @@ const Navbar = () => {
               <h3 key={i} className="font-semibold text-gray-800">{cat}</h3>
             ))}
           </div>
-        )}
+        )} */}
 
         {/* Mobile Menu */}
         {mobileMenu && (
@@ -132,22 +132,22 @@ const Navbar = () => {
   <div className="flex justify-between items-center py-2">
     
     {/* ✅ Mobile link works properly */}
-    <Link
+    {/* <Link
       to="/allproducts"
       className="hover:text-blue-600 w-full"
       onClick={() => setMobileMenu(false)} // close menu after navigation
     >
       Category
-    </Link>
+    </Link> */}
 
     {/* ✅ Dropdown only toggles on icon click */}
-    <FiChevronDown
+    {/* <FiChevronDown
       className="cursor-pointer ml-2"
       onClick={() => setOpenCategory(!openCategory)}
-    />
+    /> */}
   </div>
 
-  {/* ✅ Dropdown items appear below */}
+  {/* ✅ Dropdown items appear below
   {openCategory && (
     <div className="pl-3 space-y-1">
       {categories.map((cat, i) => (
@@ -161,7 +161,7 @@ const Navbar = () => {
         </Link>
       ))}
     </div>
-  )}
+  )} */}
 </div>
 
           </div>
