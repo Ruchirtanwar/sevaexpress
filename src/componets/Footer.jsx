@@ -28,10 +28,11 @@ const Footer = () => {
         <div>
           <h2 className="text-xl font-semibold mb-3">Our Services</h2>
           <ul className="space-y-2 text-sm">
-            <li>PHYSIOTHERAPY</li>
-            <li>DIAGNOSTICS</li>
-            <li>DIALYSIS</li>
-            <li>TELECONSULTATION</li>
+            <li>Home Dialysis Services</li>
+            <li>Home Physiotherapy</li>
+            <li>Home Diagnostics</li>
+            <li>Teleconsultation</li>
+            <li>Recruitment & Operations</li>
           </ul>
         </div>
 
