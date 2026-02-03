@@ -3,32 +3,7 @@ import { FiUser, FiChevronDown, FiSearch, FiMenu, FiX } from "react-icons/fi";
 import { Link } from "react-router-dom";
 import logo from "../assets/logo.png"
 const Navbar = () => {
-  // const [openCategory, setOpenCategory] = useState(false);
   const [mobileMenu, setMobileMenu] = useState(false);
-  const modalRef = useRef(null);
-
-  // // Close dropdown when clicking outside
-  // useEffect(() => {
-  //   const handleClickOutside = (e) => {
-  //     if (modalRef.current && !modalRef.current.contains(e.target)) {
-  //       setOpenCategory(false);
-  //     }
-  //   };
-  //   document.addEventListener("mousedown", handleClickOutside);
-  //   return () => document.removeEventListener("mousedown", handleClickOutside);
-  // }, []);
-
-  const categories = [
-    "Must Have",
-    "Personal Care",
-    "Vitamins and Supplements",
-    "Sexual Wellness",
-    "Health Concerns",
-    "Diabetic Essentials",
-    "Health Food & Drinks",
-    "Heart Care",
-  ];
-
   return (
     <nav className="w-full shadow-sm border-b bg-white">
       {/* Top Navbar */}
@@ -86,83 +61,29 @@ const Navbar = () => {
       {/* Bottom Menu */}
       <div className="w-full bg-white border-t">
         <div className="max-w-[1300px] mx-auto  items-center justify-center gap-6 py-3 px-4 lg:px-0 text-gray-700 text-[15px] font-medium hidden md:flex">
+                    <Link to="/services" className="hover:text-blue-600">Services</Link>
           <Link to="/contactus" className="hover:text-blue-600">Contact Us</Link>
           <Link to="/aboutus" className="hover:text-blue-600">About Us</Link>
+
           <Link to="/healthblog" className="hover:text-blue-600">Health Blog</Link>
 <div className="flex items-center gap-1 cursor-pointer relative">
 
-  {/* ✅ Link works normally */}
-  {/* <Link to="/allproducts" className="hover:text-blue-600"
->
-    Category
-  </Link> */}
-
-  {/* ✅ Dropdown trigger separate
-  <FiChevronDown
-    className="ml-1 cursor-pointer hover:text-blue-600"
-    onMouseEnter={() => setOpenCategory(true)}
-    onClick={() => setOpenCategory(!openCategory)}
-  /> */}
 
 </div>
         </div>
 
-        {/* Desktop Dropdown
-        {openCategory && (
-          <div
-            ref={modalRef}
-            className="absolute left-0 w-full bg-white shadow-lg border-t p-6 grid grid-cols-2 md:grid-cols-4 gap-6 z-40 animate-fadeIn  md:grid"
-            onMouseLeave={() => setOpenCategory(false)}
-          >
-            {categories.map((cat, i) => (
-              <h3 key={i} className="font-semibold text-gray-800">{cat}</h3>
-            ))}
-          </div>
-        )} */}
+    
 
         {/* Mobile Menu */}
         {mobileMenu && (
           <div className="md:hidden border-t px-4 py-3 space-y-3 bg-white">
+                        <Link to="/services" className="block">Services</Link>
             <Link to="/contactus" className="block">Contact Us</Link>
             <Link to="/aboutus" className="block">About Us</Link>
+
             <Link to="/healthblog" className="block">Health Blog</Link>
 
-            {/* Mobile Category Dropdown */}
-           <div>
-  <div className="flex justify-between items-center py-2">
-    
-    {/* ✅ Mobile link works properly */}
-    {/* <Link
-      to="/allproducts"
-      className="hover:text-blue-600 w-full"
-      onClick={() => setMobileMenu(false)} // close menu after navigation
-    >
-      Category
-    </Link> */}
-
-    {/* ✅ Dropdown only toggles on icon click */}
-    {/* <FiChevronDown
-      className="cursor-pointer ml-2"
-      onClick={() => setOpenCategory(!openCategory)}
-    /> */}
-  </div>
-
-  {/* ✅ Dropdown items appear below
-  {openCategory && (
-    <div className="pl-3 space-y-1">
-      {categories.map((cat, i) => (
-        <Link
-          key={i}
-          to={`/category/${cat.toLowerCase().replace(/ /g, "-")}`}
-          className="block text-gray-600 text-sm hover:text-blue-600"
-          onClick={() => setMobileMenu(false)} // close menu after selecting
-        >
-          {cat}
-        </Link>
-      ))}
-    </div>
-  )} */}
-</div>
+      
 
           </div>
         )}

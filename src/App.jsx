@@ -7,6 +7,7 @@ import AboutUs from './pages/AboutUs'
 import ContactUs from './pages/ContactUs'
 import AllProducts from './pages/AllProducts'
 import HealthBlog from './pages/HealthBlog'
+import Services from './pages/Services'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -20,6 +21,8 @@ function App() {
     <Route path="/aboutus" element={<AboutUs/>} />
   <Route path="/contactus" element={<ContactUs/>} />
   {/* <Route path="/allproducts" element={<AllProducts/>} /> */}
+    <Route path="/services" element={<Services/>} />
+
   <Route path="/healthblog" element={<HealthBlog/>} />
 
  </Routes>

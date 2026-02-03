@@ -1,32 +1,4 @@
-// import React from "react";
-// import Categories from "../componets/Categories";
-// import WellnessEssentials from "../componets/WellnessEssentials";
-// import FeaturedBrand from "../componets/FeaturedBrand";
-// import HealthArticles from "../componets/HealthArticles";
-// import whatsapplogo from "../assets/WhatsApp.svg";
-// const Home = () => {
-//   return (
-//     <div className="mb-6 ">
-//       <Categories />
-//       <WellnessEssentials />
-//       <FeaturedBrand />
-//       <HealthArticles />
 
-//       <div className=" fixed bottom-6 right-6 z-50 ">
-//         <img
-//           width={50}
-//           height={50}
-//           className=" cursor-pointer
-//    m-5 mr-6"
-//           src={whatsapplogo}
-//           alt="WhatsApp Chat"
-//         />
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default Home;
 // phase two 
 
 // import React from "react";
@@ -252,8 +224,8 @@ const Home = () => {
       {/* ================= SERVICES ================= */}
       <section className="bg-white text-gray-800 py-20">
         <div className="max-w-7xl mx-auto px-6">
-          <h2 className="text-3xl font-bold text-center mb-4">
-            Services & S.O.P.
+          <h2 className="text-3xl font-bold text-center uppercase mb-4">
+            Services 
           </h2>
           <p className="text-center text-gray-600 mb-12 max-w-3xl mx-auto">
             Our services follow standardized operating procedures ensuring
@@ -283,11 +255,7 @@ const Home = () => {
                 title: "Teleconsultation",
                 desc: "Remote consultations with doctors integrated with on-ground home care services."
               },
-              {
-                icon: <FaHospitalUser />,
-                title: "Operations & Recruitment",
-                desc: "Centralized onboarding of doctors, nurses and operational workforce management."
-              },
+            
             ].map((item, i) => (
               <motion.div
                 key={i}
@@ -313,7 +281,7 @@ const Home = () => {
       <section className="py-20">
         <div className="max-w-7xl mx-auto px-6">
           <h2 className="text-3xl font-bold text-center mb-12">
-            Why Seva Express Will Work
+           What Makes Seva Express Effective
           </h2>
 
           <div className="grid md:grid-cols-2 gap-8">
@@ -352,10 +320,7 @@ const Home = () => {
         </div>
       </section>
 
-      {/* ================= FOOTER =================
-      <section className="py-10 text-center text-sm text-gray-200">
-        <p>Presented by Group 3 · Academic Healthcare Innovation Project</p>
-      </section> */}
+     
 
       {/* ================= WHATSAPP ================= */}
       <div className="fixed bottom-6 right-6 z-50">

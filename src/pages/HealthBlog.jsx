@@ -3,42 +3,43 @@ import React from "react";
 /* ---------- Blog Data Array ---------- */
 const healthBlogs = [
   {
-    img: "https://assets.pharmeasy.in/apothecary/images/category/must-have.png",
-    category: "Diabetes",
-    title: "8 Symptoms Of Diabetes In Children To Watch Out For!",
+    img: "https://www.kidney.org/sites/default/files/demystifying_dialysis.png",
+    category: "Chronic Care",
+    title: "Understanding Home Dialysis: Benefits, Safety & Patient Comfort",
     author: "Dr. Akash N. Shah",
   },
   {
-    img: "https://assets.pharmeasy.in/apothecary/images/category/personal-care.png",
-    category: "Child Care",
-    title: "Nasal Drops for Babies and Kids: Types, Uses, and Safety Tips",
+    img: "https://www.goldmedalphysiotherapy.com/wp-content/uploads/2026/01/Post-surgery-physiotherapy-1024x683.png",
+    category: "Physiotherapy",
+    title: "Post-Surgery Physiotherapy at Home: Why Early Rehab Matters",
     author: "Dr. Anmol Batra",
   },
   {
-    img: "https://assets.pharmeasy.in/apothecary/images/category/health-concerns.png",
-    category: "Heart Care",
-    title: "How To Reduce Cholesterol Naturally With Lifestyle Changes",
+    img: "https://stellarix.com/wp-content/uploads/2024/11/Home-Healthcare-and-Technology-Transforming-Patient-Care-e1760080280520.jpg",
+    category: "Diagnostics",
+    title: "Home Diagnostics: Making Preventive Healthcare More Accessible",
     author: "Dr. Riya Kapoor",
   },
   {
-    img: "https://assets.pharmeasy.in/apothecary/images/category/vitamins.png",
-    category: "Nutrition",
-    title: "Are You Getting Enough Vitamin D? Signs, Symptoms & Fixes",
+    img: "https://www.apollotelehealth.com/wp-content/uploads/2023/06/How-Telemedicine-is-Transforming-Healthcare.jpeg",
+    category: "Telemedicine",
+    title: "How Teleconsultation Is Transforming Home Healthcare in India",
     author: "Dr. Kunal Verma",
   },
   {
-    img: "https://assets.pharmeasy.in/apothecary/images/category/diabetes.png",
+    img: "https://images.unsplash.com/photo-1576091160550-2173dba999ef",
     category: "Wellness",
-    title: "Benefits Of Early Morning Walk For Your Health",
+    title: "Managing Chronic Illness at Home: A Patient-Centric Approach",
     author: "Dr. Neha Sharma",
   },
   {
-    img: "https://assets.pharmeasy.in/apothecary/images/category/sexual-wellness.png",
-    category: "Lifestyle",
-    title: "How Sleep Impacts Your Metabolism: Expert Explains",
+    img: "https://images.unsplash.com/photo-1584982751601-97dcc096659c",
+    category: "Healthcare Systems",
+    title: "The Future of Integrated Home Healthcare Platforms",
     author: "Dr. Manish Patel",
   },
 ];
+
 
 /* ---------- Blog Card Component ---------- */
 const BlogCard = ({ img, category, title, author }) => {
